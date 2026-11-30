@@ -10,6 +10,7 @@ const NAV_ITEMS = [
   { href: "/games/", label: "Games", icon: Grid3X3 },
   { href: "/studio/", label: "Studio", icon: Sliders },
   { href: "/creations/", label: "My Creations", icon: FolderHeart },
+  { href: "/community/", label: "Community", icon: Compass },
 ];
 
 export default function Navbar() {

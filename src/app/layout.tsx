@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Inter, JetBrains_Mono } from "next/font/google";
 import Script from "next/script";
 import AdSenseScript from "@/components/AdSenseScript";
+import RouteScrollReset from "@/components/RouteScrollReset";
 import "./globals.css";
 import { GAMES_REGISTRY } from "@/lib/games";
 import { SITE } from "@/lib/site";
@@ -133,6 +134,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <meta name="google-adsense-account" content="ca-pub-1282068947061740" />
       </head>
       <body className="bg-[#0B0B0C] text-[#F5F5F5] min-h-screen flex flex-col antialiased selection:bg-[#C4FF2E] selection:text-[#0B0B0C]">
+        <RouteScrollReset />
         {children}
         <AdSenseScript client="ca-pub-1282068947061740" />
         <Script src="https://admin.codelove.in/t.js" strategy="afterInteractive" />
