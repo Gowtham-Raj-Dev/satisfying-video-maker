@@ -31,6 +31,7 @@ export const SITE = {
     { name: "AI Video Maker", url: "https://videomaker.codelove.in", desc: "Turn script to animated talking cartoon video" },
     { name: "Webly – Website Tools", url: "https://webly.codelove.in", desc: "Free website tools: analytics, SEO audit & site checks" },
     { name: "Minisites – Small Website", url: "https://minisites.codelove.in", desc: "Free small website builder" },
+    { name: "Noise Remover", url: "https://noiseremover.codelove.in", desc: "Free AI noise remover & audio tools" },
     { name: "Insta Downloader", url: "https://downloader.codelove.in", desc: "Download Instagram Reels, videos & stories" },
     { name: "Link in Bio", url: "https://linkinbio.codelove.in", desc: "Free bio link maker & Linktree alternative" },
     { name: "Video to GIF", url: "https://videotogif.codelove.in", desc: "Convert & compress MP4 to animated GIF" },
