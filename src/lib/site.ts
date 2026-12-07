@@ -32,6 +32,8 @@ export const SITE = {
     { name: "Webly – Website Tools", url: "https://webly.codelove.in", desc: "Free website tools: analytics, SEO audit & site checks" },
     { name: "Minisites – Small Website", url: "https://minisites.codelove.in", desc: "Free small website builder" },
     { name: "Noise Remover", url: "https://noiseremover.codelove.in", desc: "Free AI noise remover & audio tools" },
+    { name: "Audio to Text", url: "https://audiototext.codelove.in", desc: "Free audio & video to text with timestamps: Tamil, Tanglish, English" },
+    { name: "Audio Translator", url: "https://audiotranslator.codelove.in", desc: "Free Tamil audio & video to English text, subtitles and voice" },
     { name: "Insta Downloader", url: "https://downloader.codelove.in", desc: "Download Instagram Reels, videos & stories" },
     { name: "Link in Bio", url: "https://linkinbio.codelove.in", desc: "Free bio link maker & Linktree alternative" },
     { name: "Video to GIF", url: "https://videotogif.codelove.in", desc: "Convert & compress MP4 to animated GIF" },
