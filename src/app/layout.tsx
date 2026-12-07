@@ -138,7 +138,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {children}
         <AdSenseScript client="ca-pub-1282068947061740" />
         <Script src="https://admin.codelove.in/t.js" strategy="afterInteractive" />
-        <Script src="https://www.googletagmanager.com/gtag/js?id=G-E7XZ96YCVC" strategy="afterInteractive" />
+        <Script src="https://www.googletagmanager.com/gtag/js?id=G-W5T5Z7CK5S" strategy="afterInteractive" />
         <Script
           id="gtag-init"
           strategy="afterInteractive"
@@ -146,7 +146,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             __html: `window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
-gtag('config', 'G-E7XZ96YCVC');`,
+gtag('config', 'G-W5T5Z7CK5S');`,
           }}
         />
       </body>
