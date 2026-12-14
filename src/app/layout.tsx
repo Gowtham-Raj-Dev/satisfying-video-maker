@@ -6,6 +6,7 @@ import RouteScrollReset from "@/components/RouteScrollReset";
 import "./globals.css";
 import { GAMES_REGISTRY } from "@/lib/games";
 import { SITE } from "@/lib/site";
+import { ADMAVEN_SCRIPT } from "@/lib/admaven";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -132,6 +133,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <head>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
         <meta name="google-adsense-account" content="ca-pub-1282068947061740" />
+        {/* AdMaven Pop + Floater: switch on or off in src/lib/admaven.ts */}
+        {ADMAVEN_SCRIPT ? <script suppressHydrationWarning dangerouslySetInnerHTML={{ __html: ADMAVEN_SCRIPT }} /> : null}
       </head>
       <body className="bg-[#0B0B0C] text-[#F5F5F5] min-h-screen flex flex-col antialiased selection:bg-[#C4FF2E] selection:text-[#0B0B0C]">
         <RouteScrollReset />
