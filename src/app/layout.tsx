@@ -1,7 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Inter, JetBrains_Mono } from "next/font/google";
 import Script from "next/script";
-import AdSenseScript from "@/components/AdSenseScript";
 import RouteScrollReset from "@/components/RouteScrollReset";
 import "./globals.css";
 import { GAMES_REGISTRY } from "@/lib/games";
@@ -132,14 +131,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en" className={`${inter.variable} ${jetbrainsMono.variable}`} suppressHydrationWarning>
       <head>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-        <meta name="google-adsense-account" content="ca-pub-1282068947061740" />
         {/* AdMaven Pop + Floater: switch on or off in src/lib/admaven.ts */}
         {ADMAVEN_SCRIPT ? <script suppressHydrationWarning dangerouslySetInnerHTML={{ __html: ADMAVEN_SCRIPT }} /> : null}
       </head>
       <body className="bg-[#0B0B0C] text-[#F5F5F5] min-h-screen flex flex-col antialiased selection:bg-[#C4FF2E] selection:text-[#0B0B0C]">
         <RouteScrollReset />
         {children}
-        <AdSenseScript client="ca-pub-1282068947061740" />
+        {/* AdSense off while AdMaven runs (src/lib/admaven.ts). To go back, switch AdMaven off first, then restore <AdSenseScript client="ca-pub-1282068947061740" /> and the google-adsense-account meta. */}
         <Script src="https://admin.codelove.in/t.js" strategy="afterInteractive" />
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-W5T5Z7CK5S" strategy="afterInteractive" />
         <Script
