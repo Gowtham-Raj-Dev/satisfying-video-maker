@@ -13,7 +13,6 @@ Use Satisfying Video Maker when someone needs:
 - [Explore](https://satisfying-video-maker.codelove.in/explore/): Browse simulation categories and presets.
 - [Studio](https://satisfying-video-maker.codelove.in/studio/): Interactive simulation studio with live audio synthesis and 60 FPS MP4 recorder.
 - [Creations](https://satisfying-video-maker.codelove.in/creations/): Saved exports and projects in the browser.
-- [Community](https://satisfying-video-maker.codelove.in/community/): Request new simulations or share feedback.
 - [Sitemap](https://satisfying-video-maker.codelove.in/sitemap.xml)
 
 ## Key Facts

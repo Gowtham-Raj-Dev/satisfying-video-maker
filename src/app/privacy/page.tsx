@@ -17,7 +17,7 @@ export default function PrivacyPage() {
       <Navbar />
       <main className="flex-1 max-w-3xl w-full mx-auto px-4 sm:px-6 py-12 space-y-6 text-sm text-[#A1A1AA] leading-relaxed">
         <h1 className="text-3xl font-semibold tracking-tight text-[#F5F5F5]">Privacy Policy</h1>
-        <p className="text-xs">Last updated: November 26, 2026</p>
+        <p className="text-xs">Last updated: December 30, 2026</p>
 
         <section className="space-y-2">
           <h2 className="text-base font-semibold text-[#F5F5F5]">1. Local-Only Video Processing</h2>
@@ -37,6 +37,13 @@ export default function PrivacyPage() {
           <h2 className="text-base font-semibold text-[#F5F5F5]">3. Analytics &amp; Advertising</h2>
           <p>
             This static site uses Google Analytics and Google AdSense to measure aggregate traffic and keep the creative tool free without subscriptions or paywalls. Third-party services may use cookies according to their respective privacy policies.
+          </p>
+        </section>
+
+        <section className="space-y-2">
+          <h2 className="text-base font-semibold text-[#F5F5F5]">4. Contact Messages</h2>
+          <p>
+            If you send a message from the contact page, we store your name, email address and message in Google Firebase so we can read it and reply. We use it only for that. To have a message deleted, email us.
           </p>
         </section>
       </main>

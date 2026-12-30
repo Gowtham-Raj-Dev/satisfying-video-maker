@@ -3,14 +3,14 @@
 import React, { useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Menu, X, Sliders, Compass, Grid3X3, FolderHeart } from "lucide-react";
+import { Menu, X, Sliders, Compass, Grid3X3, FolderHeart, Mail } from "lucide-react";
 
 const NAV_ITEMS = [
   { href: "/explore/", label: "Explore", icon: Compass },
   { href: "/games/", label: "Games", icon: Grid3X3 },
   { href: "/studio/", label: "Studio", icon: Sliders },
   { href: "/creations/", label: "My Creations", icon: FolderHeart },
-  { href: "/community/", label: "Community", icon: Compass },
+  { href: "/contact/", label: "Contact", icon: Mail },
 ];
 
 export default function Navbar() {

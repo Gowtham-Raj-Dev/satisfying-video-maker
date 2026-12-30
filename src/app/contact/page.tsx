@@ -3,6 +3,7 @@ import React from "react";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import ContactPanel from "@/components/ContactPanel";
 import { SITE } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -20,33 +21,21 @@ export default function ContactPage() {
         <header className="space-y-2">
           <h1 className="text-3xl font-semibold tracking-tight">Contact Satisfying Video Maker</h1>
           <p className="text-sm text-[#A1A1AA]">
-            Questions, bug reports, or new physics simulation ideas for {SITE.brand}? Reach out directly.
+            Questions, bug reports, or new physics simulation ideas for {SITE.brand}? Send us a message.
           </p>
         </header>
 
         <section className="rounded-lg bg-[#141416] border border-[#29292D] p-6 space-y-4 text-sm text-[#A1A1AA] leading-relaxed">
-          <div>
-            <div className="text-xs uppercase tracking-wider text-[#A1A1AA] mb-1">Direct Support Email</div>
-            <a
-              href="mailto:support@codelove.in?subject=Satisfying%20Video%20Maker%20Feedback"
-              className="text-base font-semibold text-[#C4FF2E] hover:underline"
-            >
-              support@codelove.in
-            </a>
+          <div className="text-[#F5F5F5]">
+            <ContactPanel
+              site="satisfying-video-maker.codelove.in"
+              email="support@codelove.in"
+              accent="#C4FF2E"
+              accentInk="#0B0B0C"
+              bugHint="Which game or the studio? What happened? Add your device and browser."
+            />
           </div>
-          <p>
-            You can also connect via{" "}
-            <a
-              href={SITE.creatorUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-[#F5F5F5] underline underline-offset-4"
-            >
-              Gowtham Portfolio
-            </a>{" "}
-            or explore all creator utilities across CodeLove.
-          </p>
-          <div className="flex flex-wrap gap-3 pt-1">
+          <div className="flex flex-wrap gap-3 border-t border-[#29292D] pt-5">
             <Link
               href="/studio/"
               className="px-4 py-2 rounded-md bg-[#C4FF2E] text-[#0B0B0C] text-xs font-semibold"
