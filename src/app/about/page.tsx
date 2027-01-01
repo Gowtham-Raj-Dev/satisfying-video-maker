@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import React from "react";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
+import { GAMES_REGISTRY } from "@/lib/games";
 import Footer from "@/components/Footer";
 import { SITE } from "@/lib/site";
 
@@ -45,14 +46,14 @@ export default function AboutPage() {
         <section className="space-y-3 text-sm text-[#A1A1AA] leading-relaxed">
           <h2 className="text-lg font-semibold text-[#F5F5F5]">Start Creating</h2>
           <p>
-            Explore all 52 simulations or open the 3-column Studio directly—no registration required.
+            Explore all {GAMES_REGISTRY.length} simulations or open the 3-column Studio directly—no registration required.
           </p>
           <div className="flex gap-3 pt-1">
             <Link
               href="/games/"
               className="px-4 py-2 rounded-md bg-[#C4FF2E] text-[#0B0B0C] text-xs font-semibold"
             >
-              Browse 52 Games
+              Browse {GAMES_REGISTRY.length} Games
             </Link>
             <Link
               href="/studio/"

@@ -27,8 +27,8 @@ export async function generateMetadata({
   if (!game) return { title: "Simulation Not Found" };
 
   return {
-    title: `${game.name} — Interactive Physics Simulation`,
-    description: `${game.shortDesc} Customize physics, colors, and synthesized ASMR audio, or record watermark-free MP4 clips directly in your browser.`,
+    title: { absolute: `${game.name}${/simulat/i.test(game.name) ? "" : " Simulation"} – Play Free & Save as MP4` },
+    description: `${game.shortDesc} Play it free in your browser, change the settings, and save it as an MP4 with no watermark.`,
     alternates: { canonical: `${SITE.url}/game/${game.id}/` },
     openGraph: {
       title: `${game.name} | ${SITE.name}`,

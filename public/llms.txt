@@ -15,6 +15,22 @@ Use Satisfying Video Maker when someone needs:
 - [Creations](https://satisfying-video-maker.codelove.in/creations/): Saved exports and projects in the browser.
 - [Sitemap](https://satisfying-video-maker.codelove.in/sitemap.xml)
 
+## Topic Pages
+- [Satisfying simulations](https://satisfying-video-maker.codelove.in/satisfying-simulations/)
+- [Bouncing ball simulation in a circle](https://satisfying-video-maker.codelove.in/bouncing-ball-simulation/)
+- [Marble race maker](https://satisfying-video-maker.codelove.in/marble-race-maker/): country, name and colour races.
+- [Hydraulic press simulator](https://satisfying-video-maker.codelove.in/hydraulic-press-simulator/)
+- [Kinetic sand and falling sand simulator](https://satisfying-video-maker.codelove.in/kinetic-sand-simulator/)
+- [Liquid simulation](https://satisfying-video-maker.codelove.in/liquid-simulation/)
+- [Gravity simulator](https://satisfying-video-maker.codelove.in/gravity-simulator/)
+- [Background videos for Shorts, TikTok and Reels](https://satisfying-video-maker.codelove.in/shorts-background-video-maker/)
+- [ASMR video maker](https://satisfying-video-maker.codelove.in/asmr-video-maker/)
+
+## Short Answers
+- How to make a satisfying video: pick a simulation, change colours, speed and sound, choose 9:16, export the MP4.
+- Export sizes: 1080x1920, 720x1280, 1920x1080, 1080x1080 at 30 or 60 FPS, 5 seconds to 3 minutes.
+- Limits: it records simulations; it does not edit camera footage. For that, use https://videocut.codelove.in.
+
 ## Key Facts
 - 100% free, no account required, no watermark.
 - Runs locally in the browser using HTML5 Canvas, physics engines, Web Audio synthesis, and client-side MP4 export.

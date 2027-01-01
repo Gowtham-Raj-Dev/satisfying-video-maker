@@ -8,6 +8,9 @@ import GameCard from "@/components/GameCard";
 import MiniSimulationPreview from "@/components/MiniSimulationPreview";
 import { CATEGORIES } from "@/lib/defaults";
 import { GAMES_REGISTRY, getGameById } from "@/lib/games";
+import FaqSection from "@/components/FaqSection";
+import TopicLinks from "@/components/TopicLinks";
+import { HOME_FAQ } from "@/lib/topics";
 
 export default function HomePage() {
   const trendingGames = GAMES_REGISTRY.filter((g) => g.trending).slice(0, 6);
@@ -47,11 +50,11 @@ export default function HomePage() {
               </div>
 
               <h1 className="text-3xl sm:text-4xl lg:text-5xl font-semibold tracking-tight text-[#F5F5F5] leading-[1.12]">
-                Make Something Satisfying.
+                Satisfying video maker, free in your browser
               </h1>
 
               <p className="text-sm sm:text-base text-[#A1A1AA] leading-relaxed max-w-lg">
-                Play with physics. Create mesmerizing simulations. Export beautiful videos.
+                Play {GAMES_REGISTRY.length} satisfying simulations, change the colours and sound, and save them as MP4 videos with no watermark and no account.
               </p>
 
               <div className="flex flex-wrap items-center gap-3 pt-1">
@@ -294,6 +297,17 @@ export default function HomePage() {
                 );
               })}
             </div>
+          </div>
+        </section>
+
+        {/* Topics and questions */}
+        <section className="border-t border-[#29292D] bg-[#141416]/40">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 py-14 space-y-12">
+            <div className="space-y-4">
+              <h2 className="text-xl sm:text-2xl font-semibold text-[#F5F5F5]">Popular topics</h2>
+              <TopicLinks />
+            </div>
+            <FaqSection faq={HOME_FAQ} />
           </div>
         </section>
       </main>

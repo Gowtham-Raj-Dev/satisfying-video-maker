@@ -8,9 +8,9 @@ export const SITE = {
   creator: "Gowtham",
   creatorUrl: "https://gowtham.codelove.in",
   url: "https://satisfying-video-maker.codelove.in",
-  title: "Satisfying Video Maker — Play Physics Simulations & Export MP4 Videos",
+  title: "Satisfying Video Maker – Free Simulations to MP4 | CodeLove",
   description:
-    "Play 97 interactive satisfying physics, particle, marble race & ASMR simulations, customize visuals and synthesized audio, and export clean watermark-free 60 FPS MP4 videos directly in your browser.",
+    "Free satisfying video maker: play 97 bouncing ball, marble race, sand, liquid and hydraulic press simulations and save them as MP4. No watermark, no account.",
   keywords: [
     "satisfying video maker",
     "asmr video generator",
